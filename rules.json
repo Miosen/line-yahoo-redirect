@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "redirect", "redirect": { "url": "https://www.cna.com.tw/" } },
+    "condition": { "urlFilter": "||news.line.me", "resourceTypes": ["main_frame"] }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": { "type": "redirect", "redirect": { "url": "https://www.cna.com.tw/" } },
+    "condition": { "urlFilter": "||today.line.me", "resourceTypes": ["main_frame"] }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": { "type": "redirect", "redirect": { "url": "https://www.cna.com.tw/" } },
+    "condition": { "urlFilter": "||tw.news.yahoo.com", "resourceTypes": ["main_frame"] }
+  }
+]

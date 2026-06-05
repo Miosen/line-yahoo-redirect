@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>轉址設定</title>
+  <style>
+    body { font-family: system-ui, "Microsoft JhengHei", sans-serif; padding: 24px; max-width: 480px; }
+    label { display: block; margin-bottom: 8px; font-weight: 600; }
+    input { width: 100%; padding: 8px; box-sizing: border-box; font-size: 14px; }
+    button { margin-top: 16px; padding: 8px 20px; cursor: pointer; }
+    #reset { background: none; border: 1px solid #ccc; }
+    #status { margin-top: 12px; color: #2a7; height: 18px; font-size: 13px; }
+    .hint { margin-top: 8px; color: #888; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <label for="url">轉址目標網址</label>
+  <input id="url" type="url" placeholder="https://www.cna.com.tw/">
+  <button id="save">儲存</button>
+  <button id="reset">還原預設</button>
+  <div id="status"></div>
+  <p class="hint">預設為中央社首頁。儲存後立即生效，無需重新啟動瀏覽器。</p>
+  <script src="options.js"></script>
+</body>
+</html>
